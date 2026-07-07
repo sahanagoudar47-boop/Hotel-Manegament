@@ -1,0 +1,15 @@
+{
+  "id": "3c9d2d9a-7b8f-4f91-9d22-8b5d7f6e1234",
+  "name": "Hotel Management Environment",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-07-07T00:00:00.000Z",
+  "_postman_exported_using": "Postman/11.0.0"
+}
